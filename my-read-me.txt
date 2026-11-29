@@ -1,0 +1,14 @@
+PORT=3000
+
+EXPO_PUBLIC_SUPABASE_URL=https://jhuxymzyagzubdojxmdv.supabase.co
+EXPO_PUBLIC_SUPABASE_KEY=sb_publishable_61HEAb8AD0jWiXUldW7Beg_yhqsDNQM
+
+NEXT_PUBLIC_SUPABASE_URL=https://jhuxymzyagzubdojxmdv.supabase.co
+NEXT_PUBLIC_SUPABASE_ANON_KEY=sb_publishable_61HEAb8AD0jWiXUldW7Beg_yhqsDNQM
+
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=ramankumarve2019@gmail.com
+SMTP_PASS=jdhrituvvcomdxzg
+
+SUPABASE_SERVICE_ROLE_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImpodXh5bXp5YWd6dWJkb2p4bWR2Iiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc4NjYyMTUxOSwiZXhwIjoyMTAyMTk3NTE5fQ.WPX-F-N0vY2eUb1-sJ-kOkR6vg9wfhY5vHCr5zvR6L0
