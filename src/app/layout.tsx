@@ -3,6 +3,9 @@ import "./globals.css";
 import ThemeProvider from "@/components/ThemeProvider";
 
 export const metadata: Metadata = {
+  icons: {
+    icon: "https://mithilabuilder.com/favicon.ico",
+  },
   title: {
     default: "Mithila Builder | Admin",
     template: "%s | Mithila Builder Admin",
