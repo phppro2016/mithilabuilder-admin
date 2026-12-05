@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 
-type Theme = "light" | "dark";
+export type Theme = "light" | "dark";
 
 export function applyTheme(theme: Theme) {
   const root = document.documentElement;

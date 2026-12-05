@@ -25,30 +25,22 @@ export default function ResetPasswordPage() {
       
       let accessToken = null;
       let refreshToken = null;
-      let expiresIn = "3600";
-      let tokenType = "bearer";
 
       if (hash) {
         const hashParams = new URLSearchParams(hash.substring(1));
         accessToken = hashParams.get("access_token");
         refreshToken = hashParams.get("refresh_token");
-        expiresIn = hashParams.get("expires_in") || expiresIn;
-        tokenType = hashParams.get("token_type") || tokenType;
       }
 
       if (!accessToken) {
         accessToken = searchParams.get("access_token");
         refreshToken = searchParams.get("refresh_token");
-        expiresIn = searchParams.get("expires_in") || expiresIn;
-        tokenType = searchParams.get("token_type") || tokenType;
       }
 
       if (accessToken && refreshToken) {
         const { error } = await supabase.auth.setSession({
           access_token: accessToken,
           refresh_token: refreshToken,
-          expires_in: parseInt(expiresIn),
-          token_type: tokenType,
         });
         if (!error) {
           setVerifying(false);
