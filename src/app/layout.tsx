@@ -4,7 +4,10 @@ import ThemeProvider from "@/components/ThemeProvider";
 
 export const metadata: Metadata = {
   icons: {
-    icon: "https://mithilabuilder.com/favicon.ico",
+    icon: {
+      url: "https://mithilabuilder.com/wp-content/uploads/2026/04/cropped-cropped-cropped-logo.png-e1777276775360-204x136.png",
+      type: "image/png",
+    },
   },
   title: {
     default: "Mithila Builder | Admin",
